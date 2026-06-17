@@ -3,3 +3,6 @@ dist/
 .env*
 .project-config.json
 *.log
+.project-config.json
+.env
+.env.*
